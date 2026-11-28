@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+<rect width="280" height="280" fill="#fff"/>
+<rect x="8" y="8" width="264" height="264" fill="none" stroke="#8A5A00" stroke-width="3" stroke-dasharray="10 8"/>
+<g fill="#1F2421"><rect x="28" y="28" width="56" height="56"/><rect x="196" y="28" width="56" height="56"/><rect x="28" y="196" width="56" height="56"/></g>
+<g fill="#fff"><rect x="40" y="40" width="32" height="32"/><rect x="208" y="40" width="32" height="32"/><rect x="40" y="208" width="32" height="32"/></g>
+<g fill="#1F2421"><rect x="50" y="50" width="12" height="12"/><rect x="218" y="50" width="12" height="12"/><rect x="50" y="218" width="12" height="12"/></g>
+<text x="140" y="146" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#8A5A00">占位图 PLACEHOLDER</text>
+<text x="140" y="174" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#8A5A00">请替换为真实收款二维码</text>
+</svg>
