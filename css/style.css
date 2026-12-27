@@ -85,3 +85,13 @@ address{font-style:normal;font-size:20px;margin:0 0 20px}
   .sched td::before{content:attr(data-label) "：";color:var(--mute);font-size:14px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.more{margin:40px 0 0}
+.albums{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:32px 24px}
+.album{display:block;color:var(--ink);text-decoration:none}
+.album img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.album-t{display:block;margin-top:12px;font-family:'Noto Serif SC',serif;font-size:22px;font-weight:600}
+.album:hover .album-t{color:var(--red)}
+.photos{columns:3 260px;column-gap:16px}
+.photos a{display:block;break-inside:avoid;margin:0 0 16px}
+.photos img{display:block;width:100%;height:auto}
+@media (max-width:720px){.photos{columns:2;column-gap:8px}.photos a{margin-bottom:8px}}
